@@ -49,4 +49,30 @@ Questions to ask:
 2. how will you create a sense of community between players and allow them to share their creations with others?
 3. Do you plan to allow mods?  Level creation?
 
+# Chapter 6 - Character Development
+If the characters aren't interesting or appealing, the game is less enjoyable.  They should be distinctive, not cliche.  They must also be credible: an evil demon can't be seen worrying about orphans.  
 
+Design rule : Don't add too much detail.  Two or Three is usually enough.  
+
+Questions to ask:  
+1. Are the game's characters primarily art-based or story-based?
+2. What style is your art-based character drawn in: cartoon, comic-book superhero, realistic, gothic, etc.  Is character exaggerated in some way: cute, tough?
+3. Do your art-based characters depend upon visual stereotypes for instant identification?  Is there a reason to make the character ambiguous?
+4. How will the avatar change and grow throughout the game?  Physically, emotionally, intellectually?  Or static?
+5. What sort of sounds will each character in your game make?  What sorts of music are appropriate for them?
+6.  How do the character's grammar, vocabulary, tone of voice, and speech patterns contribute to the player's understanding of the character?
+
+# Chapter 7 - Storytelling and Narrative? 
+Although a story won't help in all cases, there are 4 reasons why they could be worthwhile: 
+1. Stories can add significantly to the entertainment that a game offers
+2. Stories attract a wider audience
+3. Stories help keep players interested in long games
+4. stories help sell the game  
+
+Design questions to ask in terms of storytelling:
+1. how do actions that you make available to the player work with the story in your game such that the story remains credible, coherent and dramatically meaningful?
+2. will story be linear or nonlinear?
+3.  How many endings will your story have?  
+4. Does the story have a narrative?  What form will it take - pages in manual, scrolling text, cut-scenes, voiceover narration?
+
+# Chapter 12 - Level Design 
