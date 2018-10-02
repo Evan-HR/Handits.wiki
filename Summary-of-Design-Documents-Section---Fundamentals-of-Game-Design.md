@@ -91,4 +91,4 @@ There are several fundamentals:
 * Make the early levels of a game tutorial levels - extremely important
 * Vary the pacing of the level 
 * When player surmounts a challenge that consumes his resources, provide more resources (many fail to do this!)
-* 
+* avoid conceptual non sequiturs : don't build elements that make no sense, like rooms accessible only via ventilation shafts 
