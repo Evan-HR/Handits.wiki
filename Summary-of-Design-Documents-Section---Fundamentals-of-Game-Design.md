@@ -23,8 +23,19 @@ The Dimensions of a World:
 * Scale: how big is the map?
 * Temporal dimension: how is time treated in the world?
 * environmental dimension: what "occupies" the space - cultural context, art style, etc. Look beyond overused worlds, especially in a sci-fi concept
-* emotional dimension: emotions of people in world but emotions designer hopes to arouse in player
+* emotional dimension: emotions of people in world but emotions designer hopes to arouse in player  
+you can ask yourself the following questions: 
+1. how is my world bounded?  Am i going to make an effort to disguise the "edge of the world": and if so, with what? what happens if the player tries to go beyond it?
+2. is time a meaningful element in my game?  does the passage of time change anything in the game world even if player does nothing?
+3. is my game world set in particular historical period?  If an alternate reality, how is it different than ours?
+4. are there people in my game world?  what are they like? do they have a complex, organized society or simple, tribal one?  
+5. what is the style and mood of the game?  how am I going to create them with art, sound, and music?
+6. what constitutes "right and wrong": in my game?  What player actions do I reward and what do I punish?
+7. how does emotion serve the entertainment value of my game?  IS it a key element of the plot?  
+8.  What emotions will I try to inspire in the player?  How will I do this?  What will be at stake?
+9. is the player rewarded in any ways for minimizing casualties, or is he punished for ignoring them?
+10.  how realistic is the portrayal of violence?  Does the realism appropriately serve the entertainment value of the game?
 
-
+# Chapter 5 - Game Concepts 
 
 
