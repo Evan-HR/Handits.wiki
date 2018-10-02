@@ -1,1 +1,1 @@
-Welcome to the HandBurglars wiki!
+Welcome to the Handits wiki!
