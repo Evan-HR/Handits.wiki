@@ -91,4 +91,49 @@ There are several fundamentals:
 * Make the early levels of a game tutorial levels - extremely important
 * Vary the pacing of the level 
 * When player surmounts a challenge that consumes his resources, provide more resources (many fail to do this!)
-* avoid conceptual non sequiturs : don't build elements that make no sense, like rooms accessible only via ventilation shafts 
+* avoid conceptual non sequiturs : don't build elements that make no sense, like rooms accessible only via ventilation shafts  
+* clearly inform players of the short term goals 
+* be clear about risks, rewards, and consequences of decisions.  "learn by dying" approach is now considered an extremely bad design practice
+* reward the player for skill, imagination, intelligence, and dedication
+* reward in a large way, punish in a small way: "catch more flies with honey than vinegar"
+* the foreground takes precedence over the background: spend more time on your machine's limited resources (polygons, memory, CPU time)
+* the purpose of an artificial opponent is to put up a good fight and then lose
+* implement multiple difficulty settings if possible
+
+Genre Specific Tips (Relevant to Handits)  
+Action Games - Vary the pace; reset mentally and physically between bouts of high-speed action  
+Puzzle Games - Give the player time to think.  Few players enjoy being forced to solve puzzles under time pressure.  Either create puzzles that give the player complete freedom to think things through before acting or allow him to pause the game and study the screen for a while  
+
+Atmosphere: color palette, lighting, weather, special effects (blood), ambient audio, music, audio effects  
+
+# Progression and Pacing  
+You want player to experience progression of some kind: narrative, growth, etc.  Pacing means frequency at which a player encounters individual challenges: fast pace means stress, slow means relaxing  
+
+Ideas for "Progression":  
+* Mechanics: core mechanics should become richer as the game goes along, many games also exhibit an increase in money, hit points, horsepower, etc., as the game progresses  
+* Experience duration: it should take more and more time to play through each subsequent level  
+* Ancillary rewards/environmental progression: unrelated to gameplay, like cut-scenes, skins, hat colors, etc  
+* Perceived Difficulty: should go up as the game progresses  
+* Character growth: besides physical aesthetic changes, you can grow them in the narrative  
+
+# Vary the Pacing 
+The pacing of any level should alternate between fast and slow periods, just as the tempo of movements in a symphony vary.  The overall pacing of the game as a whole, however, must be consistent.  
+
+# Stages of Level Design: 
+1. Vibe Phase: general, its setting, mood, key gameplay activities, and events.  You should then generate a list of features you want to appear in the level: Events that can be triggered by player action, props (objects that will be present in level), and NPCs.  You can then create a rough overview map of the level showing how landscape varies, what props and NPCs will be in which areas  
+2. Planning Phase: armed with list and sketch in stage 1, you can plan level in detail.  Use pencil and paper to work out sequence of events: both what you expect player to do and how the game will respond.  As you plan the gameplay, consider - Layout (where can they go/ not go?), Areas devoted to major challenges, Pacing, Termination conditions, resource placements, player start and end points, NPC positions and spawn points, secret areas, special event issues, landmarks for navigational purposes, destruction (can any part of level be destroyed?), storytelling triggers, save / checkpoints
+3. Art stage
+4. Code
+5. Bug Fixing
+6. User Testing and Tuning
+
+# Design Questions to Ask
+1. Where is the level?  What is the time and place?
+2. What are the initial conditions to the level?  What resources does player start with?  Any additional resources in the landscape?
+3. What is layout of the level?
+4. How will you keep player informed of short-term goals?  How do they know what to do next?
+5. What challenges will the player face there?
+6. What rewards and punishments are built into the level?
+7. How do you plan to control and vary the pacing?
+8. What events in the level will contribute to the story?
+9. What is the mood of the level? 
