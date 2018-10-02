@@ -36,6 +36,17 @@ you can ask yourself the following questions:
 9. is the player rewarded in any ways for minimizing casualties, or is he punished for ignoring them?
 10.  how realistic is the portrayal of violence?  Does the realism appropriately serve the entertainment value of the game?
 
-# Chapter 5 - Game Concepts 
+# Chapter 5 - Creative and Expressive Play
+Forms of creative expression: self-defining play; constrained creative play; and unconstrained/freeform play.  
+Avatar customization - modify within constraints, e.g., changing colors, new skills, weapons, etc.  Does player have to earn these?  
+
+Two types of attributes - Functional and Aesthetic  
+
+Functional - attributes which influence gameplay through interactions with the core mechanics (wisdom, strength, mana, sniper rifle, shotgun, etc.)  
+
+Questions to ask:  
+1. what features do you want to include to allow the player to define herself in the game: avatar, customization
+2. how will you create a sense of community between players and allow them to share their creations with others?
+3. Do you plan to allow mods?  Level creation?
 
 
