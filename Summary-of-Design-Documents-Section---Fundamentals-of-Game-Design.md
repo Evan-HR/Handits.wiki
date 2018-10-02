@@ -76,3 +76,19 @@ Design questions to ask in terms of storytelling:
 4. Does the story have a narrative?  What form will it take - pages in manual, scrolling text, cut-scenes, voiceover narration?
 
 # Chapter 12 - Level Design 
+Level designer creates not only the space in which the game takes place - furnishings and backgrounds - but also the player's moment-by-moment experience of the game and much of its emotional context.  There are fundamentals to this: ensuring players know their short-term goals and the consequences of risks.  There are 11 steps a level designer takes, from initial handoff to user testing.  
+
+Level designers create the following essential parts of a player's experience:  
+
+* the space in which game takes place  
+* the initial conditions of the level: state of various changeable features (drawbridge initially up or down), number of artificial opponents player faces, location of resource that may be found in the landscape  
+* the set of challenges within the level
+* the termination conditions of the level 
+* interplay between gameplay and story 
+* aesthetics and mood of level  
+
+There are several fundamentals:  
+* Make the early levels of a game tutorial levels - extremely important
+* Vary the pacing of the level 
+* When player surmounts a challenge that consumes his resources, provide more resources (many fail to do this!)
+* 
