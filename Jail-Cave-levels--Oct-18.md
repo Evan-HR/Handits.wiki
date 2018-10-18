@@ -18,7 +18,6 @@ Sea Monster's cave(Lvl1)
 -One player is responsible for rowing the boat
 -Enemies to fend off while traversing the lake
 -Other side of lake is the treasure room
--
 -After defeating monster, he dissolves and water starts filling the level
 -Use boat to escape up a shaft while avoiding stalactites
 
