@@ -1,3 +1,6 @@
+Meeting - Thursday, Oct 18
+Purpose: Level Design(World1/Lvl1)
+
 Hub(Jail):
 -Start in jail
 -Rooms: Jail cell, guard's room, underground foyer
@@ -6,12 +9,7 @@ Hub(Jail):
 Steal guard's key       -> **jail facility**
 Enter underground foyer -> **Prisoner's hideout**
                         -> **Natural sea monster cave**
-
-Jail Facility
-
-Prisoner's Hideout
-
-Sea Monster's cave
+Sea Monster's cave(Lvl1)
 -First descent a shaft with platforms/obstacles
 -At bottom of shaft there is a bomb room and opening with stalagmites 
 -Players must toss bombs over stalagmites and hit a weak point to create new opening to drop down
@@ -20,4 +18,12 @@ Sea Monster's cave
 -One player is responsible for rowing the boat
 -Enemies to fend off while traversing the lake
 -Other side of lake is the treasure room
+
+Sketch:
+
+Jail Facility(Lvl2)
+
+Prisoner's Hideout(Lvl3)
+
+
 
