@@ -1,4 +1,4 @@
-Jail(Hub):
+Hub(Jail):
 -Start in jail
 -Rooms: Jail cell, guard's room, underground foyer
 
